@@ -5,7 +5,7 @@ title: Experience
 ---
 ## Work Experience
 
-### Software Engineer, ML Systems — ByteDance AML
+### Software Engineer, ML Systems — ByteDance AML / Seed MaaS
 Jan 2026 – Aug 2026; San Jose, CA; Supervisors: [Xiao Yu](https://www.linkedin.com/in/fishx/), Zilin Xu
 
 - Optimized training performance of the Seed model series on [VeOmni](https://github.com/ByteDance-Seed/VeOmni) (the default trainer backend of VeRL) and VeRL on B200/GB200, including framework and kernel optimizations.

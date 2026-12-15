@@ -10,13 +10,14 @@ title: Research
 
 ## Projects
 
-### Sentry: Proactive Agent Execution with State Lineage
-Oct 2025 – Present; Supervisor: [Fan Lai](https://www.fanlai.me/) @ GAEA Lab
+### Sentry: Efficient Agent Execution via Lineage-Guided State Management
+Oct 2025 – Dec 2026; Supervisor: [Fan Lai](https://www.fanlai.me/) @ GAEA Lab
 
-- Designed a lineage-based control plane for stateful LLM agents, combining cost-aware checkpoint loading and replay to selectively recover from late-detected errors while preserving independent work.
-- Combined execution-graph matching with periodic tool-call speculation to prepare state and execute tools during model reasoning, validating action equivalence and input-state versions before reusing results.
-- Designed demand-driven KV cache write-back and GPU-memory lending during tool stalls, with prediction-guided prefetch and page reclamation to admit new requests and restore paused contexts.
-- Designed guarded asynchronous execution and sandbox colocation using learned dependency contracts, private state versions, and ordered commits, with conflict-triggered recovery and workspace splitting.
+- Built Sentry, a state-management control plane for long-running, stateful AI agents, centered on *action-attributed lineage*: a cross-layer abstraction linking model and tool actions to the state versions they consume and produce, along with their execution costs, replay constraints, and realization paths.
+- Designed lineage-guided state compilation, which jointly plans state realization from reuse, checkpoint loading, and selective replay under a resource budget, preserving independent work when agents revise earlier decisions.
+- Designed version-guarded execution that learns symbolic dependency contracts from observed state accesses to uncover latent parallelism among tool calls, validating provisional results against the agent-issued execution order.
+- Designed lookahead state management that uses historical lineage and model self-consistency probing to prepare state and eligible tool calls ahead of demand, with just-in-time KV-cache page recycling across model–tool transitions.
+- Implemented beneath LangGraph on existing sandboxes and serving engines (e.g., vLLM). Across software engineering, terminal automation, GPU kernel optimization, and state-revision workloads, Sentry improves serving throughput by 1.4–2.3×, cuts end-to-end latency by 17–50% and per-token GPU cost by 10–65%, and reduces checkpoint storage by 2.1–7.2×.
 
 ### CacheFlow: Efficient LLM Serving via Automated 3D-Parallel KV Cache Restoration
 Aug 2024 – Sept 2026; Supervisor: [Fan Lai](https://www.fanlai.me/) @ GAEA Lab

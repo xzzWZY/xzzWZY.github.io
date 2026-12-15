@@ -11,7 +11,7 @@
   venue: Preprint
   preprint: true
   year: 2026
-  authors: "Sean Nian, Jiahao Fang, Qilong Feng, Zhiyu Wu, Fan Lai"
+  authors: "Sean Nian, Hanzhang Shen, Zhiyu Wu, Jiahao Fang, Qilong Feng, Fan Lai"
 
 - title: "The ML.ENERGY Benchmark: Toward Automated Inference Energy Measurement and Optimization"
   url: https://arxiv.org/abs/2505.06371
